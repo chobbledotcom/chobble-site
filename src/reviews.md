@@ -198,4 +198,8 @@ As well as building websites, I make [Chobble Tickets](https://tickets.chobble.c
 >
 > _by [Paul](https://maps.app.goo.gl/kNqgHRNaMgPDp7Mo8), Chobble Tickets user_
 
+> We've using Chobble Tickets for our parents association and it has been very easy and quick to set up and for parents to buy tickets. We even customised the appearance with the help of AI. It saves us per ticket sale costs compared to the alternatives so there is more money for us to donate. Stef has even implemented an improvement at our request and responds to our emails instantly.
+>
+> _by [Andrew Lindfield](https://maps.app.goo.gl/sZmxqVCGUWUW49qa6), via Google, Chobble Tickets user_
+
 **If you'd like to work with me on your website, [get in touch](/contact/).**
